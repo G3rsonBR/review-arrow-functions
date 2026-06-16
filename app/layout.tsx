@@ -17,6 +17,9 @@ export const metadata: Metadata = {
   title: "Review: Arrow Functions | Exercícios Interativos",
   description: "30 exercícios interativos sobre Arrow Functions em JavaScript",
   keywords: ["arrow functions", "javascript", "exercícios", "programação", "ES6"],
+  icons: {
+    icon: "/favicon.svg",
+  },
   openGraph: {
     title: "Review: Arrow Functions",
     description: "30 exercícios interativos sobre Arrow Functions em JavaScript",

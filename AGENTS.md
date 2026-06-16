@@ -58,3 +58,7 @@ review-arrow-functions/
 - TypeScript estrito
 - Gerenciamento de pacotes com pnpm
 - Usar `@/` para imports absolutos
+
+---
+
+> Para instruções detalhadas de cada etapa, veja `.agents/INDEX.md`.

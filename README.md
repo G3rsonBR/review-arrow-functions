@@ -58,6 +58,14 @@ Manipulação de arrays, uso com `map`/`filter`/`reduce`, `this` em arrow functi
 ### Difícil — `listas/hard.md`
 Composição de funções, currying, closures com arrows, encadeamento de métodos.
 
+## Funcionalidades
+
+- 30 exercícios em 3 níveis (Fácil, Médio, Difícil)
+- Alternância entre modo claro e escuro com persistência em localStorage
+- Accordion com apenas 1 lista aberta por vez e scroll automático
+- Validação de inputs (JSON e campos numéricos)
+- Layout responsivo
+
 ## Comandos
 
 | Comando       | Descrição                |
@@ -72,3 +80,10 @@ Composição de funções, currying, closures com arrows, encadeamento de métod
 - [Next.js Docs](https://nextjs.org/docs)
 - [React Docs](https://react.dev)
 - [MDN Arrow Functions](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+
+## 🖖 Desenvolvimento com IA
+
+Este projeto foi desenvolvido com auxílio de agentes de IA especializados,
+cada um com instruções específicas em `.agents/`. Toda decisão, código e
+configuração foram revisados e validados manualmente — o papel da IA foi
+de execução técnica, não de direcionamento do projeto.
