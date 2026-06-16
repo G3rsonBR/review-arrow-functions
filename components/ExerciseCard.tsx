@@ -37,6 +37,18 @@ export default function ExerciseCard({ exercise }: ExerciseCardProps) {
 
   function handleExecute() {
     setError(null)
+
+    for (const p of exercise.params) {
+      if (p.type === "number") {
+        const val = params[p.name]
+        if (val === "" || val === undefined || Number.isNaN(Number(val))) {
+          setError("Preencha todos os campos corretamente")
+          setResult(null)
+          return
+        }
+      }
+    }
+
     try {
       const fn = new Function("return " + exercise.solutionFn)()
       const paramValues = exercise.params.map((p) =>

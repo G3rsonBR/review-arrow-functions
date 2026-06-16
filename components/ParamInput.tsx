@@ -44,13 +44,18 @@ export default function ParamInput({ param, value, onChange }: ParamInputProps) 
         {param.label}
       </label>
       {param.type === "number" ? (
-        <input
-          type="number"
-          id={param.name}
-          value={(value as number | undefined) ?? ""}
-          onChange={(e) => onChange(e.target.value === "" ? "" : Number(e.target.value))}
-          className="border rounded-lg p-2 w-full bg-transparent dark:bg-zinc-800 dark:border-zinc-700 dark:text-zinc-100"
-        />
+        <div>
+          <input
+            type="number"
+            id={param.name}
+            value={(value as number | undefined) ?? ""}
+            onChange={(e) => onChange(e.target.value === "" ? "" : Number(e.target.value))}
+            className={`border rounded-lg p-2 w-full bg-transparent dark:bg-zinc-800 dark:text-zinc-100 ${value !== "" && (typeof value !== "number" || Number.isNaN(value)) ? "border-red-500" : "dark:border-zinc-700"}`}
+          />
+          {value !== "" && (typeof value !== "number" || Number.isNaN(value)) && (
+            <p role="alert" className="text-red-500 text-sm mt-1">Valor inválido</p>
+          )}
+        </div>
       ) : (
         <input
           type="text"
