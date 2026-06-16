@@ -123,10 +123,10 @@ export default function ExerciseCard({ exercise }: ExerciseCardProps) {
       )}
 
       {result !== null && result !== undefined && !error && (
-        <div role="status" className="bg-zinc-50 dark:bg-zinc-800 border dark:border-zinc-700 rounded-lg p-3">
+        <div role="status" className="bg-zinc-50 dark:bg-zinc-800 border dark:border-zinc-700 rounded-lg p-3 overflow-x-auto">
           <span className="text-sm font-medium text-zinc-500 dark:text-zinc-400">Resultado:</span>
           {isObject ? (
-            <pre className="mt-1 text-sm font-mono whitespace-pre-wrap">
+            <pre className="mt-1 text-sm font-mono whitespace-pre-wrap break-all">
               {JSON.stringify(result, null, 2)}
             </pre>
           ) : (
